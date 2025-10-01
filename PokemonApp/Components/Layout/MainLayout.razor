@@ -1,0 +1,34 @@
+﻿@inherits LayoutComponentBase
+
+@* Required *@
+<MudThemeProvider />
+<MudPopoverProvider />
+
+@* Needed for dialogs *@
+<MudDialogProvider />
+
+@* Needed for snackbars *@
+<MudSnackbarProvider />
+
+<MudLayout>
+    <MudAppBar>
+        Pokemon List
+    </MudAppBar>
+    <MudMainContent>
+        @Body
+        <div id="blazor-error-ui">
+            An unhandled error has occurred.
+            <a href="" class="reload">Reload</a>
+            <a class="dismiss">🗙</a>
+        </div>
+    </MudMainContent>
+    
+    <footer>
+        <MudAppBar Color="Color.Primary" Fixed="false">
+            All rights reserved. © 2025 - PokemonApp
+        </MudAppBar>
+
+    </footer>
+</MudLayout>
+
+

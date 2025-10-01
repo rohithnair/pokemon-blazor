@@ -1,0 +1,57 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<h1>Pokemons</h1>
+    <MudTable Items="@pokemons" Hover="true" Breakpoint="Breakpoint.Sm"  LoadingProgressColor="Color.Info">
+        <HeaderContent>
+            <MudTh>Name</MudTh>
+            <MudTh>Height</MudTh>
+            <MudTh>Weight</MudTh>
+            <MudTh>Abilities</MudTh>
+        </HeaderContent>
+        <RowTemplate Context="pokemon">
+            <MudTd DataLabel="Name">@pokemon.Title</MudTd>
+            <MudTd DataLabel="Height">@pokemon.Height</MudTd>
+            <MudTd DataLabel="Weight">@pokemon.Weight</MudTd>
+            <MudTd DataLabel="Abilities">@((MarkupString)@pokemon.Abilities)<br /></MudTd>
+            <MudTd><MudButton Variant="Variant.Outlined" Size="Size.Small" OnClick="@(() => ShowDetailsClick(pokemon.Title))">@(pokemon.ShowDetails ? "Hide" : "Show") Images</MudButton></MudTd>
+        </RowTemplate>
+        
+        <ChildRowContent Context="pokemon">
+            @if(pokemon.ShowDetails) {
+                <MudTr>
+                    <td colspan="5">
+                        <MudCard Elevation="0">
+                            <MudCarousel Class="mud-width-full" Style="height:200px;" ShowArrows="@arrows" ShowBullets="@bullets" EnableSwipeGesture="@enableSwipeGesture" AutoCycle="@autocycle" TData="object">
+                                <MudCarouselItem Transition="transition" Color="@Color.Primary">
+                                    <div class="d-flex" style="height:100%">
+                                        @if (pokemon.MainCardImage != null && pokemon.MainCardImage.Any())
+                                        {
+                                            <MudImage Src="@pokemon.MainCardImage.First().Url" Alt="@pokemon.Title"></MudImage>
+                                        }
+                                    </div>
+                                </MudCarouselItem>
+                                <MudCarouselItem Transition="transition" Color="@Color.Secondary">
+                                    <div class="d-flex" style="height:100%">
+                                        @if (pokemon.FrontImage != null && pokemon.FrontImage.Any())
+                                        {
+                                            <MudImage Src="@pokemon.FrontImage.First().Url" Alt="@pokemon.Title"></MudImage>
+                                        }
+                                    </div>
+                                </MudCarouselItem>
+                                <MudCarouselItem Transition="transition" Color="@Color.Info">
+                                    <div class="d-flex" style="height:100%">
+                                        @if (pokemon.BackImage != null && pokemon.BackImage.Any())
+                                        {
+                                            <MudImage Src="@pokemon.BackImage.First().Url" Alt="@pokemon.Title"></MudImage>
+                                        }
+                                    </div>
+                                </MudCarouselItem>
+                            </MudCarousel>
+
+                        </MudCard>
+                    </td>
+                </MudTr>
+            }
+        </ChildRowContent>
+    </MudTable>

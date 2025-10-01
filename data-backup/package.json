@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@kontent-ai/data-ops": "^2.3.13"
+  }
+}
