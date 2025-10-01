@@ -20,6 +20,21 @@ A Blazor Server application that displays Pokemon data from Kontent.ai CMS with 
 ![Image Carousel](carousel.png)
 *MudBlazor carousel displaying Main Card, Front, and Back images*
 
+### Kontent.ai Pokemon content type
+![Image Carousel](kontent-pokemon.png)
+*Kontent.ai Pokemon content type*
+
+### Kontent.ai Pokemon list content type
+![Image Carousel](kontent-pokemon-list.png)
+*Kontent.ai Pokemon list linked content type*
+
+### Kontent.ai Pokemon content. Example of Pikachu
+![Image Carousel](kontent-pokemon-pikachu.png)
+*Kontent.ai Pokemon list linked content type*
+
+### Kontent.ai Pokemon list content. Example of published content
+![Image Carousel](kontent-pokemon-list-content.png)
+*Kontent.ai Pokemon list linked content type*
 
 ## Prerequisites
 
