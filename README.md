@@ -10,6 +10,17 @@ A Blazor Server application that displays Pokemon data from Kontent.ai CMS with 
 - 📱 Responsive design using MudBlazor components
 - 🌐 Real-time updates with Blazor Server
 
+## Screenshots
+
+### Pokemon List View
+![Pokemon List](main_app.png)
+*Main Pokemon table showing basic information with toggle buttons*
+
+### Interactive Image Carousel
+![Image Carousel](carousel.png)
+*MudBlazor carousel displaying Main Card, Front, and Back images*
+
+
 ## Prerequisites
 
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
